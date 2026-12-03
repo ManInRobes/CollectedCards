@@ -1,3 +1,9 @@
+/*
+TODO:
+- Add Login functionality
+- Add Logout functionality
+*/
+
 const express = require('express');
 const fs = require('fs');
 const path = require('path');

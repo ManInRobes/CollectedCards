@@ -1,8 +1,5 @@
-/* TODO: Darkmode Button Styling
+/*
    TODO: Login Page
-   TODO: Make styling more align with Figma idea
-   TODO: Fix Header buttons
-  - see tasks area 
 */
 
 /* Fonts 
@@ -61,6 +58,16 @@ body.dark-mode {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+header{
+  padding-top: 25px;
+  padding-bottom: 35px;
+}
+
+#darkmode-toggle{
+  position: absolute;
+  right: 6%;
 }
 
 body {
@@ -193,7 +200,7 @@ strong{
 }
 
 #recipe-display h4{
-  padding: 1.3 rem;
+  padding: 1.3rem;
 }
 
 #recipe-display ul, #recipe-display ol {

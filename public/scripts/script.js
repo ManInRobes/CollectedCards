@@ -2,7 +2,6 @@
 TODO:
 - Add Login functionality
 - Add Logout functionality
-- Add Manager data ^, and as a manager select from cooks to add recipes to their Task page
 */
 
 // Toggle Light/Dark mode and save preference to localStorage
@@ -137,7 +136,7 @@ async function loadUserData() {
 
     // Wrap the empty message in an <li> so it matches the <ul> structure
     if (user.savedRecipes.length === 0) {
-      const emptyHtml = '<li style="padding: 0.5rem 0; color: #6b7280; font-size: 0.875rem; list-style: none;">No saved recipes yet.</li>';
+      const emptyHtml = '<li style="padding: 0.5rem 0; font-size: 0.875rem; list-style: none;">No saved recipes yet.</li>';
       if (savedListEl) savedListEl.innerHTML = emptyHtml;
       if (tasksSavedListEl) tasksSavedListEl.innerHTML = emptyHtml;
       return;
@@ -159,7 +158,7 @@ async function loadUserData() {
         ${recipe.ingredients && recipe.ingredients.length > 0 ? `
           <div style="margin-top: 0.5rem;">
             <strong style="font-size: 0.85rem">Ingredients:</strong>
-            <ul style="margin-top: 0.2rem; padding-left: 1.2rem; font-size: 0.85rem; color: #4b5563;">
+            <ul style="margin-top: 0.2rem; padding-left: 1.2rem; font-size: 0.85rem;">
               ${recipe.ingredients.map(i => `<li>${i.display}</li>`).join('')}
             </ul>
           </div>
